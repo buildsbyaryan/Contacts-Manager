@@ -115,7 +115,7 @@ Available endpoints:
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/buildsbyaryan/Contacts-Manager.git
 ```
 
 Open the project directory:
